@@ -6,8 +6,8 @@ on the page comes from `lib.js`, the file the test suite runs. `g` is 9.8 throug
 
 Built by **Amer Karim**.
 
-- Live page: https://amerkarim114-hab.github.io/Amer-Karim-Fluids-Calculator/
-- Source: https://github.com/amerkarim114-hab/Amer-Karim-Fluids-Calculator
+- Live page: https://amerkarim2.github.io/Amer-Karim-Pressure-and-Fluids/
+- Source: https://github.com/amerkarim2/Amer-Karim-Pressure-and-Fluids
 
 ## The formulas
 
